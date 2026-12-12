@@ -4,5 +4,5 @@ services:
     image: ulis-research-connect:latest
     container_name: ulis-research-connect
     ports:
-      - "${PORT:-8080}:80"
+      - "${PORT:-9011}:80"
     restart: unless-stopped
