@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ulis-research-connect:latest
+    container_name: ulis-research-connect
+    ports:
+      - "${PORT:-8080}:80"
+    restart: unless-stopped

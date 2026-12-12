@@ -1,0 +1,12 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+*.md
+*.log
+.DS_Store
+Thumbs.db
+.hallmark
+.impeccable
+assets/image1.png
