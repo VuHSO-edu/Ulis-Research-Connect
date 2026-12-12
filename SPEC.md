@@ -66,7 +66,7 @@ Landing page **ULIS Research Connect** trình bày trực quan mô hình trung g
 
 ### Mục 1: Đầu trang (Hero Section)
 - **Logo:** Kích thước lớn, dễ nhận diện, đặt ở vị trí nổi bật đầu trang.
-- **Slogan:** Đặt ngay gần logo (ví dụ: *"Kết nối nghiên cứu — Chia sẻ tri thức sinh viên ULIS"*).
+- **Slogan:** Đặt ngay gần logo (*"Cho khảo sát, nhận tri thức"*).
 - **Tên dự án (Tiếng Anh):** `ULIS Research Connect` (`H1`).
 - **Mô tả (Tiếng Việt):** *"Nền tảng kết nối và chia sẻ khảo sát dành cho sinh viên Trường Đại học Ngoại ngữ - ĐHQGHN"*.
 - **Micro-badge tin cậy:** *"Dành cho sinh viên ULIS · Dựa trên khảo sát 111 sinh viên"*.
