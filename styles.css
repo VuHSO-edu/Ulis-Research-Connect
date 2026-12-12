@@ -451,26 +451,6 @@ h2 {
   color: var(--color-primary-action);
 }
 
-.hero-trust-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  width: fit-content;
-  padding: 4px 12px;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--color-primary);
-  background-color: var(--color-primary-soft);
-  border: 1px solid var(--color-primary-border);
-  border-radius: var(--radius-md);
-}
-
-.hero-trust-badge svg {
-  width: 15px;
-  height: 15px;
-  color: var(--color-primary-action);
-}
-
 .hero-title {
   margin: 0 0 12px;
   font-size: clamp(2.125rem, 4.5vw, 3.25rem);
