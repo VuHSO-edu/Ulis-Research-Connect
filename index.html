@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ULIS Research Connect: Nền tảng kết nối và chia sẻ khảo sát dành cho sinh viên Trường Đại học Ngoại ngữ - ĐHQGHN." />
+  <title>ULIS Research Connect: Kết nối và Chia sẻ Khảo sát Sinh viên ULIS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="header-brand" aria-label="ULIS Research Connect - Trang chủ">
+        <span class="brand-mark brand-mark--sm" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="url(#ulisGradSm)" />
+            <path d="M12 12V21C12 25.4183 15.5817 29 20 29C24.4183 29 28 25.4183 28 21V12" stroke="white" stroke-width="3" stroke-linecap="round" />
+            <circle cx="20" cy="14" r="3" fill="#93C5FD" />
+            <path d="M16.5 21.5L19 24L24 18.5" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="ulisGradSm" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1E3A8A" />
+                <stop offset="1" stop-color="#2563EB" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="header-brand-text">ULIS Research Connect</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Điều hướng chính">
+        <a href="#about">Giới thiệu</a>
+        <a href="#benefits">Lợi ích</a>
+        <a href="#surveys">Tìm khảo sát</a>
+        <a href="#submit-survey">Đăng khảo sát</a>
+        <a href="#feedback">Đánh giá</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#register" class="btn btn-primary btn-sm">Đăng ký ngay</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Mở menu điều hướng"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Điều hướng di động" hidden>
+      <a href="#about">Giới thiệu</a>
+      <a href="#benefits">Lợi ích</a>
+      <a href="#surveys">Tìm khảo sát</a>
+      <a href="#submit-survey">Đăng khảo sát</a>
+      <a href="#feedback">Đánh giá</a>
+      <a href="#register" class="btn btn-primary btn-block">Đăng ký ngay</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- MỤC 1: ĐẦU TRANG (HERO SECTION) -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <!-- Logo TO, dễ thấy + Slogan đặt gần logo -->
+          <div class="hero-logo-block">
+            <div class="brand-mark brand-mark--lg" aria-hidden="true">
+              <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="72" height="72" rx="18" fill="url(#ulisGradLg)" />
+                <path d="M21 20V37C21 45.2843 27.7157 52 36 52C44.2843 52 51 45.2843 51 37V20" stroke="white" stroke-width="5" stroke-linecap="round" />
+                <circle cx="36" cy="24" r="5" fill="#93C5FD" />
+                <path d="M29.5 38.5L34 43L43 33" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                <defs>
+                  <linearGradient id="ulisGradLg" x1="0" y1="0" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1E3A8A" />
+                    <stop offset="1" stop-color="#2563EB" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="hero-slogan-wrap">
+              <span class="hero-slogan">Kết nối nghiên cứu, chia sẻ tri thức sinh viên ULIS</span>
+              <span class="hero-trust-badge">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                Khảo sát từ 111+ sinh viên ULIS
+              </span>
+            </div>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">ULIS Research Connect</h1>
+          <p class="hero-subtitle">
+            Nền tảng kết nối và chia sẻ khảo sát dành cho sinh viên Trường Đại học Ngoại ngữ - ĐHQGHN
+          </p>
+          <p class="hero-lead">
+            Giúp sinh viên thực hiện nghiên cứu khoa học, khóa luận, bài tập môn học tiếp cận đúng đối tượng nhanh chóng, minh bạch thời gian làm và tích điểm công bằng theo cơ chế <strong>“Cho và Nhận”</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#surveys" class="btn btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              Tìm khảo sát
+            </a>
+            <a href="#submit-survey" class="btn btn-outline btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+              Đăng khảo sát
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img
+              src="assets/image1.jpg"
+              alt="Minh họa sinh viên ULIS ngồi làm việc và thực hiện khảo sát nghiên cứu trên laptop"
+              class="hero-image"
+              width="600"
+              height="450"
+            />
+            <div class="hero-floating-stat" aria-label="Thống kê ý tưởng">
+              <span class="stat-value">52,3%</span>
+              <span class="stat-label">Sinh viên ủng hộ cơ chế tích điểm “Cho và Nhận”</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 2: GIỚI THIỆU (VẤN ĐỀ & TÍNH NĂNG) -->
+    <section class="section section--subtle" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="about-title" class="section-title">Giải quyết bài toán tìm mẫu khảo sát tại ULIS</h2>
+          <p class="section-desc">
+            Xuất phát từ khảo sát thực tế trên <strong>111 sinh viên ULIS</strong>, ULIS Research Connect tập trung các khảo sát học thuật vào một nền tảng chung, thay thế việc chia sẻ rời rạc qua nhóm chat và mạng xã hội.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Vấn đề sinh viên gặp phải -->
+          <article class="info-card info-card--problem">
+            <h3 class="card-title-with-icon">
+              <svg class="inline-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+              </svg>
+              Vấn đề sinh viên đang gặp phải
+            </h3>
+            <ul class="feature-list">
+              <li>
+                <strong>Khó tìm đủ người tham gia đúng đối tượng:</strong> Người tạo khảo sát chủ yếu nhờ bạn bè, người quen và nhóm lớp nên phạm vi hẹp, tốn nhiều thời gian.
+              </li>
+              <li>
+                <strong>Kênh chia sẻ phân tán:</strong> Chưa có công cụ tìm kiếm và phân loại khảo sát theo chủ đề, ngôn ngữ hay nhóm đối tượng nghiên cứu.
+              </li>
+              <li>
+                <strong>Thiếu động lực &amp; thiếu minh bạch:</strong> Người tham gia thường ngại khảo sát quá dài, không rõ mục đích sử dụng dữ liệu và chưa có quyền lợi cụ thể, dễ dẫn đến phản hồi hời hợt.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Tính năng website -->
+          <article class="info-card info-card--solution">
+            <h3 class="card-title-with-icon">
+              <svg class="inline-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg>
+              Tính năng của ULIS Research Connect
+            </h3>
+            <ul class="feature-list">
+              <li>
+                <strong>Cổng tìm kiếm &amp; phân loại tập trung:</strong> Lọc nhanh khảo sát theo chủ đề, lĩnh vực học thuật và thời gian hoàn thành dự kiến.
+              </li>
+              <li>
+                <strong>Minh bạch thông tin &amp; bảo mật dữ liệu:</strong> Hiển thị rõ mục đích nghiên cứu trước khi làm; kết nối trực tiếp tới biểu mẫu Google Forms của người tạo mà không lưu dữ liệu nhạy cảm.
+              </li>
+              <li>
+                <strong>Cơ chế tích điểm “Cho và Nhận”:</strong> Hoàn thành khảo sát hợp lệ để nhận điểm đóng góp và dùng điểm tăng khả năng tiếp cận cho khảo sát của chính bạn.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 3: CÁC LỢI ÍCH CỦA WEBSITE -->
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="benefits-title" class="section-title">Lợi ích khi tham gia ULIS Research Connect</h2>
+          <p class="section-desc">
+            Xây dựng cộng đồng nghiên cứu tương trợ giữa sinh viên các khoa, câu lạc bộ và nhóm nghiên cứu khoa học tại ULIS.
+          </p>
+        </div>
+
+        <!-- Cơ chế Cho và Nhận 3 bước -->
+        <div class="steps-banner" aria-label="Quy trình Cho và Nhận">
+          <div class="step-item">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Tham gia khảo sát</h3>
+              <p>Chọn khảo sát phù hợp, xem trước thời gian dự kiến và mục đích nghiên cứu.</p>
+            </div>
+          </div>
+          <div class="step-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="step-item">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Nhận điểm đóng góp</h3>
+              <p>Tích lũy điểm thưởng tương ứng với độ dài khảo sát sau khi hoàn thành hợp lệ.</p>
+            </div>
+          </div>
+          <div class="step-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="step-item">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Tăng tiếp cận khảo sát</h3>
+              <p>Dùng điểm tích lũy để ưu tiên hiển thị khảo sát của bạn tới đúng đối tượng.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <h3 class="card-title-with-icon">
+              <svg class="inline-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              Tiết kiệm thời gian tìm mẫu
+            </h3>
+            <p>Không còn phải gửi link thủ công vào từng nhóm lớp. Khảo sát được đưa tới đúng nhóm sinh viên quan tâm.</p>
+          </article>
+
+          <article class="benefit-card">
+            <h3 class="card-title-with-icon">
+              <svg class="inline-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Nâng cao chất lượng dữ liệu
+            </h3>
+            <p>Người tham gia tự nguyện chọn chủ đề phù hợp và có động lực rõ ràng, hạn chế tình trạng điền qua loa.</p>
+          </article>
+
+          <article class="benefit-card">
+            <h3 class="card-title-with-icon">
+              <svg class="inline-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+              Kết nối cộng đồng học thuật
+            </h3>
+            <p>Thúc đẩy tinh thần hỗ trợ lẫn nhau giữa sinh viên làm NCKH, khóa luận tốt nghiệp và hoạt động CLB.</p>
+          </article>
+
+          <article class="benefit-card">
+            <h3 class="card-title-with-icon">
+              <svg class="inline-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              An toàn &amp; quen thuộc
+            </h3>
+            <p>Sử dụng trực tiếp Google Forms quen thuộc của người tạo, đảm bảo ẩn danh và minh bạch thông tin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 4: TÌM VÀ LÀM KHẢO SÁT -->
+    <section class="section section--subtle" id="surveys" aria-labelledby="surveys-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="surveys-title" class="section-title">Tìm và làm khảo sát</h2>
+          <p class="section-desc">
+            Trải nghiệm tìm kiếm khảo sát theo từ khóa hoặc chủ đề. Bấm <strong>“Làm khảo sát”</strong> để mở biểu mẫu Google Form thật và đóng góp ý kiến cho sinh viên nghiên cứu.
+          </p>
+        </div>
+
+        <!-- Thanh tìm kiếm & Bộ lọc -->
+        <div class="search-toolbar">
+          <div class="search-input-wrap">
+            <label for="survey-search" class="sr-only">Tìm kiếm khảo sát theo tên hoặc chủ đề</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="search"
+              id="survey-search"
+              class="search-input"
+              placeholder="Tìm theo tên khảo sát, chủ đề (ví dụ: tiết kiệm điện, Shopee, giấc ngủ)..."
+              autocomplete="off"
+            />
+            <button type="button" id="clear-search-btn" class="clear-search-btn" aria-label="Xóa từ khóa tìm kiếm" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="filter-chips" role="group" aria-label="Lọc theo chủ đề">
+            <button type="button" class="filter-chip is-active" data-topic="all">Tất cả</button>
+            <button type="button" class="filter-chip" data-topic="Môi trường">Môi trường</button>
+            <button type="button" class="filter-chip" data-topic="Tiêu dùng">Tiêu dùng</button>
+            <button type="button" class="filter-chip" data-topic="Đời sống sinh viên">Đời sống sinh viên</button>
+          </div>
+        </div>
+
+        <p class="survey-result-count" id="survey-result-count" aria-live="polite">
+          Hiển thị <strong>3</strong> khảo sát hiện có
+        </p>
+
+        <!-- Danh sách thẻ khảo sát -->
+        <div class="surveys-grid" id="surveys-grid">
+          <article class="survey-card" data-topic="Môi trường" data-search="khảo sát nhận thức và hành vi tiết kiệm điện của giới trẻ việt nam môi trường">
+            <div class="survey-card-top">
+              <span class="topic-badge">Môi trường</span>
+              <span class="points-badge" title="Điểm cộng minh họa theo cơ chế Cho và Nhận">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                +2 điểm
+              </span>
+            </div>
+            <h3 class="survey-title">KHẢO SÁT NHẬN THỨC VÀ HÀNH VI TIẾT KIỆM ĐIỆN CỦA GIỚI TRẺ VIỆT NAM</h3>
+            <p class="survey-purpose">Tìm hiểu mức độ nhận thức và thói quen sử dụng điện tiết kiệm của sinh viên và giới trẻ hiện nay.</p>
+            <div class="survey-meta">
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                Dự kiến: 3 đến 5 phút
+              </span>
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                </svg>
+                Google Forms
+              </span>
+            </div>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfL2Gr8w-vsyzoGDuGdr8BOOOkemb0LoFtZmayEaZvyET9qxg/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-block survey-cta"
+            >
+              Làm khảo sát
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="survey-card" data-topic="Tiêu dùng" data-search="khảo sát hành vi mua sắm trên shopee tiêu dùng thương mại điện tử">
+            <div class="survey-card-top">
+              <span class="topic-badge">Tiêu dùng</span>
+              <span class="points-badge" title="Điểm cộng minh họa theo cơ chế Cho và Nhận">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                +2 điểm
+              </span>
+            </div>
+            <h3 class="survey-title">Khảo sát hành vi mua sắm trên Shopee</h3>
+            <p class="survey-purpose">Thu thập thông tin về tần suất, yếu tố ảnh hưởng và trải nghiệm mua sắm trực tuyến trên sàn Shopee.</p>
+            <div class="survey-meta">
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                Dự kiến: ~3 phút
+              </span>
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                </svg>
+                Google Forms
+              </span>
+            </div>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSe9NfJauM6Ew8yyoFfSbuesz8jQn9x0hC0HwdJUHtYWXZSPfw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-block survey-cta"
+            >
+              Làm khảo sát
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="survey-card" data-topic="Đời sống sinh viên" data-search="khảo sát về ảnh hưởng của thói quen ngủ tới kết quả học tập của sinh viên ulis đời sống sinh viên">
+            <div class="survey-card-top">
+              <span class="topic-badge">Đời sống sinh viên</span>
+              <span class="points-badge" title="Điểm cộng minh họa theo cơ chế Cho và Nhận">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                +3 điểm
+              </span>
+            </div>
+            <h3 class="survey-title">KHẢO SÁT VỀ ẢNH HƯỞNG CỦA THÓI QUEN NGỦ TỚI KẾT QUẢ HỌC TẬP CỦA SINH VIÊN ULIS</h3>
+            <p class="survey-purpose">Nghiên cứu mối liên hệ giữa giờ giấc, chất lượng giấc ngủ và hiệu quả học tập của sinh viên ULIS.</p>
+            <div class="survey-meta">
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                Dự kiến: 4 đến 5 phút
+              </span>
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                </svg>
+                Google Forms
+              </span>
+            </div>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSd-dLCMf049jkCHAfBIzX0a3h9Twz4M8_4nvXkHtFRbTth4Zw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-block survey-cta"
+            >
+              Làm khảo sát
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </article>
+        </div>
+
+        <!-- Empty state khi không tìm thấy kết quả -->
+        <div class="empty-state" id="survey-empty-state" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <h3>Không tìm thấy khảo sát phù hợp</h3>
+          <p>Thử đổi từ khóa khác hoặc đặt lại bộ lọc chủ đề để xem tất cả khảo sát đang mở.</p>
+          <button type="button" id="reset-filters-btn" class="btn btn-outline">Xem tất cả khảo sát</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 5: ĐĂNG KHẢO SÁT -->
+    <section class="section" id="submit-survey" aria-labelledby="submit-title">
+      <div class="container">
+        <div class="submit-layout">
+          <div class="submit-intro">
+            <h2 id="submit-title" class="section-title">Đăng khảo sát của bạn</h2>
+            <p class="section-desc">
+              Điền thông tin khảo sát để đưa lên hệ thống. Mọi khảo sát đều đi qua bước kiểm duyệt nhằm đảm bảo nội dung học thuật rõ ràng, minh bạch mục đích và không chứa liên kết độc hại.
+            </p>
+            <div class="submit-tips">
+              <h3>Lưu ý để khảo sát được duyệt nhanh:</h3>
+              <ul>
+                <li>Ghi rõ tên đề tài và nhóm đối tượng cần khảo sát.</li>
+                <li>Mô tả ngắn gọn mục đích nghiên cứu &amp; thời gian làm dự kiến.</li>
+                <li>Sử dụng đường dẫn Google Forms / Microsoft Forms ở chế độ công khai.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form id="publish-survey-form" novalidate>
+              <div class="form-group">
+                <label for="survey-name">Tên khảo sát <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="survey-name"
+                  name="surveyName"
+                  placeholder="Ví dụ: Khảo sát thói quen tự học ngoại ngữ của sinh viên năm nhất ULIS"
+                  required
+                />
+                <span class="field-error" id="error-survey-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="survey-topic">Chủ đề / Lĩnh vực <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="survey-topic" name="surveyTopic" required>
+                  <option value="">-- Chọn chủ đề / lĩnh vực --</option>
+                  <option value="Học tập & NCKH">Học tập &amp; NCKH</option>
+                  <option value="Ngôn ngữ & Văn hóa">Ngôn ngữ &amp; Văn hóa</option>
+                  <option value="Đời sống sinh viên">Đời sống sinh viên</option>
+                  <option value="Tiêu dùng & Thị trường">Tiêu dùng &amp; Thị trường</option>
+                  <option value="Môi trường & Xã hội">Môi trường &amp; Xã hội</option>
+                  <option value="Khác">Khác</option>
+                </select>
+                <span class="field-error" id="error-survey-topic" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="survey-desc">Mô tả khảo sát <span class="required-mark" aria-hidden="true">*</span></label>
+                <textarea
+                  id="survey-desc"
+                  name="surveyDesc"
+                  rows="4"
+                  placeholder="Nêu rõ mục đích khảo sát, đối tượng phù hợp và thời gian hoàn thành dự kiến (ví dụ: ~4 phút)..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-survey-desc" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="survey-url">Đường dẫn biểu mẫu <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="url"
+                  id="survey-url"
+                  name="surveyUrl"
+                  placeholder="https://docs.google.com/forms/d/e/..."
+                  required
+                />
+                <span class="field-error" id="error-survey-url" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Đăng khảo sát
+              </button>
+            </form>
+
+            <!-- Trạng thái Chờ phê duyệt sau khi bấm Đăng -->
+            <div class="pending-state" id="publish-pending-state" hidden tabindex="-1" role="status" aria-live="polite">
+              <h3>Chờ phê duyệt: Khảo sát của bạn đã được ghi nhận!</h3>
+              <p>
+                Ban quản trị ULIS Research Connect sẽ kiểm duyệt nội dung và đường dẫn biểu mẫu trước khi hiển thị công khai trên hệ thống.
+              </p>
+              <div class="pending-summary" id="pending-summary"></div>
+              <button type="button" id="submit-another-btn" class="btn btn-outline btn-block">
+                Đăng thêm khảo sát khác
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 6: FEEDBACK CỦA 2 NGƯỜI ĐÃ SỬ DỤNG BẢN THỬ NGHIỆM -->
+    <section class="section section--subtle" id="feedback" aria-labelledby="feedback-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="feedback-title" class="section-title">Phản hồi từ bản thử nghiệm</h2>
+          <p class="section-desc">
+            Trải nghiệm thực tế của sinh viên ULIS đã tham gia thử nghiệm giao diện và quy trình kết nối khảo sát.
+          </p>
+        </div>
+
+        <div class="feedback-grid">
+          <article class="feedback-card">
+            <div class="feedback-quote-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+            </div>
+            <blockquote class="feedback-text">
+              “Trước đây khi làm bài tập nhóm hay nghiên cứu môn học, mình phải gửi link khảo sát vào rất nhiều nhóm lớp mà vẫn thiếu mẫu. Với ULIS Research Connect, mọi khảo sát đều hiển thị rõ thời gian làm và chủ đề nên mình dễ tìm đúng người làm hơn hẳn.”
+            </blockquote>
+            <div class="feedback-author">
+              <img
+                src="assets/image2.png"
+                alt="Ảnh chân dung Trần Khánh Linh, sinh viên khoa NN&VH Anh"
+                class="author-avatar"
+                width="64"
+                height="64"
+              />
+              <div>
+                <h3 class="author-name">Trần Khánh Linh</h3>
+                <p class="author-role">Khoa NN&amp;VH Anh (ULIS)</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="feedback-card">
+            <div class="feedback-quote-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+            </div>
+            <blockquote class="feedback-text">
+              “Mình thích nhất cơ chế tích điểm ‘Cho và Nhận’ và việc ghi rõ thời gian dự kiến ngay trên thẻ khảo sát. Khi mình bỏ 3 đến 5 phút giúp các bạn khác làm khảo sát, mình cũng có động lực và điểm để khảo sát của mình được nhiều bạn chú ý hơn.”
+            </blockquote>
+            <div class="feedback-author">
+              <img
+                src="assets/image3.png"
+                alt="Ảnh chân dung Trương Như Quỳnh, sinh viên khoa NN&VH Nhật Bản"
+                class="author-avatar"
+                width="64"
+                height="64"
+              />
+              <div>
+                <h3 class="author-name">Trương Như Quỳnh</h3>
+                <p class="author-role">Khoa NN&amp;VH Nhật Bản (ULIS)</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MỤC 7: ĐĂNG KÝ SỬ DỤNG WEBSITE CHÍNH THỨC -->
+    <section class="section register-section" id="register" aria-labelledby="register-title">
+      <div class="container">
+        <div class="register-box">
+          <div class="register-copy">
+            <h2 id="register-title">Đăng ký sử dụng website chính thức</h2>
+            <p>
+              Để lại thông tin để nhận thông báo sớm nhất khi ULIS Research Connect mở tài khoản chính thức và kích hoạt hệ thống tích điểm cho sinh viên ULIS.
+            </p>
+          </div>
+
+          <div class="register-form-wrap">
+            <form id="register-form" novalidate>
+              <div class="form-group">
+                <label for="reg-name">Họ và tên <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="text" id="reg-name" name="regName" placeholder="Nguyễn Văn A" required />
+                <span class="field-error" id="error-reg-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-email">Email liên hệ <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="email" id="reg-email" name="regEmail" placeholder="tenban@vnu.edu.vn hoặc Gmail" required />
+                <span class="field-error" id="error-reg-email" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-role">Nhu cầu sử dụng <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="reg-role" name="regRole" required>
+                  <option value="">-- Chọn nhu cầu chính --</option>
+                  <option value="Đăng khảo sát tìm người tham gia">Đăng khảo sát tìm người tham gia</option>
+                  <option value="Tham gia làm khảo sát tích điểm">Tham gia làm khảo sát tích điểm</option>
+                  <option value="Cả hai (Đăng và Làm khảo sát)">Cả hai (Đăng và Làm khảo sát)</option>
+                </select>
+                <span class="field-error" id="error-reg-role" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-white btn-lg btn-block">
+                Đăng ký nhận thông báo
+              </button>
+            </form>
+
+            <div class="register-success" id="register-success" hidden tabindex="-1" role="status" aria-live="polite">
+              <h3>
+                <svg class="inline-success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Đăng ký thành công!
+              </h3>
+              <p id="register-success-text"></p>
+              <button type="button" id="register-another-btn" class="btn btn-outline-light">
+                Đăng ký cho người khác
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MỤC 8: CHÂN TRANG (FOOTER) -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <span class="brand-mark brand-mark--sm" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="40" height="40" rx="10" fill="#2563EB" />
+              <path d="M12 12V21C12 25.4183 15.5817 29 20 29C24.4183 29 28 25.4183 28 21V12" stroke="white" stroke-width="3" stroke-linecap="round" />
+              <circle cx="20" cy="14" r="3" fill="#93C5FD" />
+              <path d="M16.5 21.5L19 24L24 18.5" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="footer-title">ULIS Research Connect</span>
+        </div>
+        <p class="footer-desc">
+          Nền tảng kết nối và chia sẻ khảo sát dành cho sinh viên Trường Đại học Ngoại ngữ - ĐHQGHN.
+        </p>
+        <p class="footer-team">Đơn vị thực hiện: <strong>Nhóm 134 Bánh Mì Que</strong></p>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Thông tin liên hệ</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <a href="mailto:nguyenthichauahihi@gmail.com">nguyenthichauahihi@gmail.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <a href="tel:0384681569">0384681569</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Số 2 Phạm Văn Đồng (Trường ĐH Ngoại ngữ - ĐHQGHN)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Điều hướng nhanh</h3>
+        <ul>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#benefits">Lợi ích &amp; Cơ chế</a></li>
+          <li><a href="#surveys">Tìm &amp; làm khảo sát</a></li>
+          <li><a href="#submit-survey">Đăng khảo sát</a></li>
+          <li><a href="#register">Đăng ký sử dụng</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 ULIS Research Connect · Nhóm 134 Bánh Mì Que. Dự án phục vụ sinh viên ULIS - ĐHQGHN.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
