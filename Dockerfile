@@ -8,7 +8,7 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 # Copy only the required static site files
 COPY index.html styles.css script.js /usr/share/nginx/html/
-COPY assets/image1.jpg assets/image2.png assets/image3.png /usr/share/nginx/html/assets/
+COPY assets/logo.svg assets/image1.jpg assets/image2.png assets/image3.png /usr/share/nginx/html/assets/
 
 EXPOSE 80
 

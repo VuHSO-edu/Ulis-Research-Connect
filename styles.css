@@ -309,9 +309,10 @@ h2 {
   white-space: nowrap;
 }
 
+.brand-mark--sm img,
 .brand-mark--sm svg {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
 }
 
 .nav-desktop {
@@ -434,9 +435,10 @@ h2 {
   margin-bottom: 20px;
 }
 
+.brand-mark--lg img,
 .brand-mark--lg svg {
-  width: 72px;
-  height: 72px;
+  width: 96px;
+  height: 96px;
 }
 
 .hero-slogan-wrap {

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="ulisLogoGrad" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10255A" />
+      <stop offset="100%" stop-color="#1D56C9" />
+    </linearGradient>
+  </defs>
+  <!-- Shield / Badge Base -->
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="url(#ulisLogoGrad)" />
+  <rect x="11" y="11" width="98" height="98" rx="21" stroke="#8CB8F7" stroke-opacity="0.35" stroke-width="2" />
+
+  <!-- Open Book / Research Crest -->
+  <path d="M28 74C38 69 49 69 60 75C71 69 82 69 92 74V88C82 83 71 83 60 89C49 83 38 83 28 88V74Z" fill="#EDF4FC" />
+  <path d="M60 75V89" stroke="#17337A" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Stylized U + Connection Nodes -->
+  <path d="M36 33V50C36 60.4934 46.7452 69 60 69C73.2548 69 84 60.4934 84 50V33" stroke="#F8FBFF" stroke-width="7.5" stroke-linecap="round" />
+  <circle cx="36" cy="31" r="5.5" fill="#8CB8F7" />
+  <circle cx="84" cy="31" r="5.5" fill="#8CB8F7" />
+
+  <!-- Research Check / Spark -->
+  <circle cx="60" cy="44" r="11" fill="#2B6CB0" stroke="#F8FBFF" stroke-width="2.5" />
+  <path d="M55 44.5L58.5 48L66 40.5" stroke="#F8FBFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
